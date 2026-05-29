@@ -1,0 +1,95 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Click on the messages" : {
+
+    },
+    "Colours will randomly change on tapping" : {
+
+    },
+    "English" : {
+
+    },
+    "Greetings!" : {
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سلام!"
+          }
+        }
+      }
+    },
+    "Hello my friend" : {
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ہیلو میرے دوست"
+          }
+        }
+      }
+    },
+    "I hope you like it" : {
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مجھے امید ہے کہ آپ کو یہ پسند آئے گا"
+          }
+        }
+      }
+    },
+    "I hope you're doing good" : {
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مجھے امید ہے کہ آپ اچھا کر رہے ہیں"
+          }
+        }
+      }
+    },
+    "It has multiple principles used" : {
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اس میں متعدد اصول استعمال کیے گئے ہیں"
+          }
+        }
+      }
+    },
+    "This is my first app built using SwiftUI" : {
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "یہ میری پہلی ایپ ہے جسے SwiftUI کا استعمال کرتے ہوئے بنایا گیا ہے۔"
+          }
+        }
+      }
+    },
+    "Urdu" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اردو"
+          }
+        }
+      }
+    },
+    "Welcome to my first SwiftUI iOS App" : {
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "میری پہلی SwiftUI iOS ایپ میں خوش آمدید"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
